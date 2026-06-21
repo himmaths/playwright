@@ -1,0 +1,10 @@
+{
+    "id":1,
+  "username":"mukesh@gmail.com" ,
+  "password":"admin@123",
+  "interest": ["Cypress","Java","API"],
+  "address" :{
+             "area":"HSR",
+             "city":"Banglore"
+  }
+}
